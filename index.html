@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BACHRAJ VISUALS | Premium Video Editing & Visual Design Studio</title>
+  
+  <!-- SEO & OpenGraph Meta Tags -->
+  <meta name="description" content="BACHRAJ VISUALS by Chirag Bachraj — Premium video editing, speed ramps, anime AMVs, motion graphics, and high-retention reel edits for creators, agencies, and brands." />
+  <meta property="og:title" content="BACHRAJ VISUALS | Creative Studio" />
+  <meta property="og:description" content="Crafted to be remembered. Cinematic edits, speed ramps, anime visuals, motion graphics, and product films crafted for creators and brands." />
+  <meta property="og:image" content="/logo.jpeg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="/logo.jpeg" />
+  <link rel="apple-touch-icon" href="/logo.jpeg" />
+
+  <!-- Google Fonts: Manrope & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <!-- Film Grain Overlay -->
+  <div class="film-grain-overlay"></div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Site Header / Navbar -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="brand-logo">
+        <img src="/logo.jpeg" alt="BACHRAJ VISUALS Logo" />
+      </a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#thumbnails" id="revealThumbnailsNavBtn" class="nav-link">Thumbnails</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-primary">
+          <span>Let's Talk</span>
+          <span style="font-size: 0.9em;">➔</span>
+        </a>
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
+    <div class="hero-glow-bg"></div>
+
+    <div class="container">
+      <div class="hero-content fade-in-up">
+        
+        <!-- Value Proposition Badge Strip -->
+        <div class="hero-value-badge">
+          <span class="pulse-dot"></span>
+          <span class="badge-text">PREMIUM VIDEO EDITING & VISUAL DESIGN</span>
+        </div>
+
+        <h1 class="hero-headline">
+          CRAFTED TO BE <br />
+          <span class="highlight">REMEMBERED.</span>
+        </h1>
+
+        <p class="hero-subheadline">
+          Cinematic edits, speed ramps, anime visuals, motion graphics, and product films crafted for creators, agencies, and brands.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#work" class="btn-primary">
+            <span>View Selected Work</span>
+            <span style="font-size: 0.9em;">➔</span>
+          </a>
+          <a href="#contact" class="btn-secondary">
+            <span>Let's Work Together</span>
+          </a>
+        </div>
+
+        <!-- Editorial Stats Bar -->
+        <div id="heroStatsGrid" class="hero-stats-grid">
+          <!-- Rendered via JS -->
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="work" class="section-padding">
+    <div class="container">
+      
+      <div style="text-align: center;" class="fade-in-up">
+        <span class="section-tag">01 / SELECTED WORK</span>
+        <h2 class="section-title">Crafted for <span class="accent-text">Maximum Retention</span></h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Archive of 12 recent cuts across Speedramps, Anime AMVs, and Creator Podcasts. Filter by category to inspect specific edit workflows.
+        </p>
+
+        <!-- Filter Tabs -->
+        <div class="portfolio-tabs-wrapper">
+          <button class="tab-btn active" data-filter="all">ALL (12)</button>
+          <button class="tab-btn" data-filter="speedramp">SPEEDRAMPS (4)</button>
+          <button class="tab-btn" data-filter="anime">ANIME (4)</button>
+          <button class="tab-btn" data-filter="podcast">PODCASTS (4)</button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div id="portfolioGrid" class="portfolio-grid">
+        <!-- Rendered dynamically from portfolioData.js -->
+      </div>
+
+      <!-- Expandable Thumbnail Showcase Section -->
+      <div id="thumbnailShowcaseSection" class="thumbnail-showcase-section">
+        <div style="text-align: center;">
+          <span class="section-tag">02 / THUMBNAILS</span>
+          <h3 class="section-title">High-CTR <span class="accent-text">Thumbnail Design</span></h3>
+          <p class="section-subtitle" style="margin: 0 auto;">
+            Cover graphics designed to maximize initial click-through rates before the video plays.
+          </p>
+        </div>
+
+        <div id="thumbnailGrid" class="thumbnail-grid">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section-padding" style="background: var(--bg-secondary);">
+    <div class="container">
+      
+      <div class="fade-in-up">
+        <span class="section-tag">03 / CAPABILITIES</span>
+        <h2 class="section-title">Creative Studio <span class="accent-text">Services</span></h2>
+        <p class="section-subtitle">
+          From viral social media reels to velocity speed ramps, anime AMVs, and motion graphic overlays — specialized post-production packages built for scale.
+        </p>
+      </div>
+
+      <div id="servicesGrid" class="services-grid">
+        <!-- Rendered dynamically from portfolioData.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      
+      <div class="about-grid">
+        
+        <!-- Portrait Frame -->
+        <div class="about-portrait-frame fade-in-up">
+          <div class="portrait-inner">
+            <img src="/logo.jpeg" alt="Chirag Bachraj Studio Monogram" class="logo-avatar" />
+          </div>
+        </div>
+
+        <!-- Bio Content -->
+        <div class="about-text-content fade-in-up">
+          <span class="section-tag">04 / STUDIO</span>
+          <h2 class="section-title">Chirag Bachraj <br /><span class="accent-text">BACHRAJ VISUALS</span></h2>
+          
+          <p class="about-bio-text">
+            BACHRAJ VISUALS is a post-production studio led by Chirag Bachraj. We specialize in high-retention social media reels, velocity speedramps, anime AMVs, and motion graphics for creators, agencies, and brands.
+          </p>
+
+          <p class="about-bio-text">
+            In modern digital media, viewer attention is won or lost in the first second. Our workflow combines kinetic pacing, precision sound design, and clean visual typography to ensure your content stands out.
+          </p>
+
+          <div style="margin-top: 0.5rem;">
+            <div style="font-family: var(--font-mono); font-weight: 700; font-size: 0.8rem; color: var(--text-main); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.75rem;">SOFTWARE STACK & POST-PRODUCTION SUITE</div>
+            <div id="toolsGrid" class="tools-grid">
+              <!-- Rendered dynamically (CapCut, Premiere Pro, After Effects) -->
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-padding contact-section-wrapper">
+    <div class="container">
+      
+      <div style="text-align: center;" class="fade-in-up">
+        <span class="section-tag">05 / INQUIRIES</span>
+        <h2 class="section-title">Let's create something <br /><span class="accent-text">worth watching.</span></h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Ready to elevate your digital content? Get in touch for project discussions and fast turnarounds.
+        </p>
+      </div>
+
+      <div class="contact-layout fade-in-up">
+        
+        <!-- Left Side: Direct Contact Pills -->
+        <div class="contact-direct-card">
+          <div>
+            <h3 class="contact-heading-large">Direct Connect</h3>
+            <p style="color: var(--text-secondary); font-size: 0.925rem; margin-top: 0.5rem;">
+              Reach out via Email or Instagram DM for project inquiries and client quotes.
+            </p>
+          </div>
+
+          <!-- Email Pill -->
+          <div class="contact-pill-btn">
+            <div class="pill-left">
+              <div class="pill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="pill-title">EMAIL</div>
+                <div class="pill-value">bachrajchirag498@gmail.com</div>
+              </div>
+            </div>
+            <button id="copyEmailBtn" class="copy-btn">COPY</button>
+          </div>
+
+          <!-- Instagram Pill -->
+          <a href="https://instagram.com/chirag0009.bachraj" target="_blank" rel="noopener noreferrer" class="contact-pill-btn">
+            <div class="pill-left">
+              <div class="pill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </div>
+              <div>
+                <div class="pill-title">INSTAGRAM</div>
+                <div class="pill-value">@chirag0009.bachraj</div>
+              </div>
+            </div>
+            <span style="color: var(--accent); font-weight: 700;">➔</span>
+          </a>
+
+          <!-- Guarantee Badge -->
+          <div style="display: flex; align-items: center; gap: 0.6rem; font-family: var(--font-mono); font-size: 0.75rem; color: var(--text-muted); padding-top: 1rem; border-top: 1px solid var(--border-subtle);">
+            <span style="width: 6px; height: 6px; background: var(--accent); border-radius: 50%; display: inline-block;"></span>
+            RESPONSE TIME: UNDER 2 HOURS
+          </div>
+        </div>
+
+        <!-- Right Side: Contact Form -->
+        <div class="contact-form-card">
+          <form id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" class="form-control" placeholder=" " required />
+              <label for="name" class="floating-label">YOUR NAME / CREATOR HANDLE</label>
+            </div>
+
+            <div class="form-group">
+              <input type="email" id="email" class="form-control" placeholder=" " required />
+              <label for="email" class="floating-label">YOUR EMAIL ADDRESS</label>
+            </div>
+
+            <div class="form-group">
+              <select id="projectType" class="form-control" required>
+                <option value="" disabled selected hidden></option>
+                <option value="Cinematic Video Editing">Cinematic Video Editing</option>
+                <option value="Speedramp & Velocity">Speedramp & Velocity Edits</option>
+                <option value="Anime AMV Edits">Anime AMV Edits</option>
+                <option value="Motion Graphics">Motion Graphics & Visual Assets</option>
+                <option value="Podcast Clip Package">Podcast Clip Package</option>
+                <option value="Thumbnail Design">Thumbnail Design</option>
+                <option value="Other / Custom Project">Other / Custom Project</option>
+              </select>
+              <label for="projectType" class="floating-label">SELECT PROJECT TYPE</label>
+            </div>
+
+            <div class="form-group">
+              <textarea id="message" class="form-control" placeholder=" " required></textarea>
+              <label for="message" class="floating-label">TELL US ABOUT YOUR PROJECT VISION...</label>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; padding: 0.9rem;">
+              <span>SEND PROJECT INQUIRY</span>
+              <span>➔</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="brand-logo">
+          <img src="/logo.jpeg" alt="BACHRAJ VISUALS Footer Logo" />
+        </a>
+
+        <ul class="footer-nav">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="footer-socials">
+          <a href="https://instagram.com/chirag0009.bachraj" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="mailto:bachrajchirag498@gmail.com" class="social-icon-btn" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 BACHRAJ VISUALS. All rights reserved. Creative Studio by Chirag Bachraj.</div>
+        <a href="#hero" style="color: var(--text-muted); text-decoration: none;">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Video Lightbox Modal -->
+  <div id="videoModal" class="modal-backdrop">
+    <div class="modal-container">
+      <button id="modalCloseBtn" class="modal-close-btn" aria-label="Close modal">✕</button>
+      <div id="modalVideoBox" class="modal-video-box"></div>
+      <div class="modal-body-content">
+        <div id="modalMeta" style="display: flex; align-items: center; gap: 1rem; margin-bottom: 0.75rem;"></div>
+        <h3 id="modalTitle" class="section-title" style="font-size: 1.4rem; margin-bottom: 0.5rem;"></h3>
+        <p id="modalDesc" style="color: var(--text-secondary); font-size: 0.95rem; line-height: 1.6;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Thumbnail Toast Prompt -->
+  <div id="thumbnailPromptToast" class="thumbnail-prompt-toast">
+    <div class="toast-header-text">
+      <span>High-CTR Thumbnail Design</span>
+    </div>
+    <div class="toast-subtext">
+      Would you like to inspect our thumbnail design portfolio engineered for maximum click-through rates?
+    </div>
+    <div class="toast-actions">
+      <button id="toastShowBtn" class="btn-primary" style="font-size: 0.75rem; padding: 0.5rem 1rem;">View Thumbnails</button>
+      <button id="toastDismissBtn" class="btn-secondary" style="font-size: 0.75rem; padding: 0.5rem 1rem;">Dismiss</button>
+    </div>
+  </div>
+
+  <!-- Toast Copy Feedback Banner -->
+  <div id="toastBanner" class="toast-banner"></div>
+
+  <!-- JavaScript Modules -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
